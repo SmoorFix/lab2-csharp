@@ -38,7 +38,7 @@ namespace lab2_tpo_lib
             {
                 n += 1;
                 if (n >= MaxIter) return res;
-                s = s * (-(x * x)) / ((2 * n) * (2 * n + 1));
+                s = s * (-x) / ((2 * n) * (2 * n + 1));
                 res += s;
             }
             return res;
